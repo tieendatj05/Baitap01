@@ -1,0 +1,14 @@
+kotlin version: 2.0.21
+error message: The daemon has terminated unexpectedly on startup attempt #1 with error code: 0. The daemon process output:
+    ... (14 more lines)
+    15. 	at java.logging/java.util.logging.StreamHandler.flush(Unknown Source)
+    16. 	at java.logging/java.util.logging.FileHandler.publish0(Unknown Source)
+    17. 	at java.logging/java.util.logging.FileHandler.publish(Unknown Source)
+    18. 	at java.logging/java.util.logging.Logger.log(Unknown Source)
+    19. 	at java.logging/java.util.logging.Logger.doLog(Unknown Source)
+    20. 	at java.logging/java.util.logging.Logger.log(Unknown Source)
+    21. 	at java.logging/java.util.logging.Logger.info(Unknown Source)
+    22. 	at org.jetbrains.kotlin.daemon.KotlinCompileDaemonBase.mainImpl(KotlinCompileDaemon.kt:114)
+    23. 	at org.jetbrains.kotlin.daemon.KotlinCompileDaemon.main(KotlinCompileDaemon.kt:191)
+    24. Kotlin compile daemon is ready
+
